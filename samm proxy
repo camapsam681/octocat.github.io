@@ -1,0 +1,131 @@
+shop-roblox/
+│
+├── index.html
+├── style.css
+├── script.js
+└── images/
+    ├── 19k.png
+    ├── 49k.png
+    ├── 99k.png
+    └── 499k.png<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Túi Mù Roblox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎁 SHOP TÚI MÙ ROBLOX</h1>
+    <p>Mở là mê - Trúng là phê</p>
+</header>
+
+<section class="products">
+
+    <div class="card">
+        <img src="images/19k.png">
+        <h2>Túi Mù 19K</h2>
+        <p>Quà ngẫu nhiên cơ bản</p>
+        <span>19.000đ</span>
+        <button>Mua ngay</button>
+    </div>
+
+    <div class="card">
+        <img src="images/49k.png">
+        <h2>Túi Mù 49K</h2>
+        <p>Nhiều vật phẩm hiếm</p>
+        <span>49.000đ</span>
+        <button>Mua ngay</button>
+    </div>
+
+    <div class="card">
+        <img src="images/99k.png">
+        <h2>Túi Mù 99K</h2>
+        <p>Cơ hội trúng item VIP</p>
+        <span>99.000đ</span>
+        <button>Mua ngay</button>
+    </div>
+
+    <div class="card">
+        <img src="images/499k.png">
+        <h2>Túi Mù 499K</h2>
+        <p>Siêu hiếm - Siêu giá trị</p>
+        <span>499.000đ</span>
+        <button>Mua ngay</button>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0f0f1e;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:40px;
+    background:linear-gradient(90deg,#6a00ff,#8f00ff);
+}
+
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    width:250px;
+    background:#1a1a2e;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+}
+
+.card h2{
+    margin:10px 0;
+}
+
+.card span{
+    display:block;
+    color:#00ff88;
+    font-size:24px;
+    font-weight:bold;
+    margin:10px;
+}
+
+button{
+    background:#8f00ff;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    margin-bottom:20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#b347ff;
+}const buttons = document.querySelectorAll("button");
+
+buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+        alert("Cảm ơn bạn đã mua túi mù Roblox!");
+    });
+});
